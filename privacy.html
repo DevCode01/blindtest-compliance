@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlindTestIA — Politique de confidentialité</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #f7f7f9; color: #222; }
+  header { background: linear-gradient(135deg, #7c3aed, #db2777); color: #fff; padding: 40px 24px; text-align: center; }
+  header h1 { margin: 0; font-size: 1.9em; }
+  header p { margin: 8px 0 0; opacity: .92; }
+  main { max-width: 820px; margin: 32px auto; padding: 0 20px 60px; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  h2 { font-size: 1.25em; margin: 0 0 12px; color: #7c3aed; }
+  p, li { line-height: 1.6; font-size: .97em; }
+  a { color: #7c3aed; }
+  .badge { display: inline-block; background: #ff0000; color: #fff; font-weight: 700; font-size: .75em; padding: 3px 10px; border-radius: 999px; vertical-align: middle; margin-left: 8px; }
+  footer { text-align: center; color: #777; font-size: .85em; padding: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎵 BlindTestIA <span class="badge" style="background:rgba(255,255,255,.2)">YouTube API Services</span></h1>
+  <p>Politique de confidentialité — Blind tests musicaux quotidiens</p>
+</header>
+<main>
+  <div class="card">
+    <h2>1. Collecte des données</h2>
+    <p>BlindTestIA est un outil personnel d'automatisation permettant de générer et de publier des
+    vidéos de blind test musical sur une chaîne YouTube. L'application :</p>
+    <ul>
+      <li>n'utilise les <strong>YouTube API Services</strong> que pour : l'upload de vidéos sur la chaîne
+      du propriétaire du compte, le dépôt de miniatures et de bannière, la lecture des métadonnées de la
+      chaîne (titre, statistiques) et de la liste des vidéos uploadées ;</li>
+      <li>ne collecte <strong>aucune donnée personnelle</strong> d'utilisateurs tiers : aucune donnée de
+      comptes YouTube autres que celui du propriétaire n'est lue, stockée ou transmise ;</li>
+      <li>ne stocke aucune donnée de navigation, aucun cookie, aucune donnée de localisation.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2. Utilisation des données YouTube</h2>
+    <p>Les identifiants OAuth autorisés permettent exclusivement la gestion de la chaîne YouTube du
+    propriétaire : publication de vidéos en privé puis en public, mise à jour de la bannière et des
+    miniatures. Aucune donnée n'est vendue, partagée ni transférée à des tiers.</p>
+    <p>L'application respecte les <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">Conditions d'utilisation des services API YouTube</a> ainsi que les
+    <a href="https://www.youtube.com/t/terms">Conditions d'utilisation de YouTube</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. Règles de confidentialité de Google</h2>
+    <p>Vos données sont traitées conformément à la
+    <a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a>, qui décrit la
+    gestion des informations par Google lorsque vous utilisez ses services.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Suppression des données et révocation d'accès</h2>
+    <p>Vous pouvez à tout moment <strong>révoquer l'accès</strong> de BlindTestIA à votre compte YouTube,
+    ce qui supprime immédiatement les jetons OAuth stockés localement (fichier <code>yt_token.json</code>) :
+    </p>
+    <ul>
+      <li>Via la page <a href="https://myaccount.google.com/permissions">Autorisations de compte Google</a>
+      (ou <a href="https://myaccount.google.com/security">Sécurité</a> → « Applications tierces ayant accès au compte ») ;
+      </li>
+      <li>En supprimant manuellement le fichier de jeton local (<code>~/blindtest/yt_token.json</code>) et le
+      client OAuth dans la Google Cloud Console.</li>
+    </ul>
+    <p>La suppression d'un jeton met immédiatement fin à toute interaction de l'application avec votre compte.
+    Aucune copie des jetons ou des vidéos n'est conservée ailleurs que sur le poste de déploiement.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Conservation et sécurité</h2>
+    <p>Les jetons d'accès sont conservés uniquement sur la machine de déploiement, chiffrés au repos par le
+    système d'exploitation. Aucune donnée utilisateur n'est conservée au-delà de la session d'upload.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Contact</h2>
+    <p>Pour toute question relative à la confidentialité : contact via la chaîne
+    <a href="https://www.youtube.com/@blindtestmusique">@blindtestmusique</a>.</p>
+  </div>
+
+  <div class="card" style="border-left:4px solid #ff0000">
+    <h2>English summary (compliance)</h2>
+    <p>This application uses the <strong>YouTube API Services</strong> solely to upload videos and manage
+    the channel owned by the account holder. No third-party user data is collected, stored or shared.
+    Use of the service is subject to the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Users may revoke access at any
+    time via <a href="https://myaccount.google.com/permissions">Google Account permissions</a>, which deletes
+    the locally stored OAuth tokens.</p>
+  </div>
+</main>
+<footer>BlindTestIA — 2026 · <a href="terms.html">Conditions d'utilisation</a></footer>
+</body>
+</html>
